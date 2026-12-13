@@ -1,0 +1,22 @@
+# OS
+.DS_Store
+*.DS_Store
+.THUMBS
+
+# Editors / tooling
+*.swp
+*.swo
+*~
+.\#*
+.idea/
+.vscode/
+
+# Lua language server settings are per-machine
+.luarc.json
+.emmyrc.json
+
+# Packaged / leftover files
+*.zip
+*.bak
+*.orig
+*.rej
