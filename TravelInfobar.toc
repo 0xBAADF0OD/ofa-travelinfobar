@@ -1,0 +1,11 @@
+## Interface: 16001
+## Title: Travel Infobar
+## Notes: The next two boats, zeppelins, airships and the Deeprun Tram on the info bar: destination and the time left, on your continent, for your faction.
+## Author: Smoergi
+## X-License: GPL-3.0-or-later
+## Version: 1.0.0
+## OptionalDeps: OneForAll
+## SavedVariables: TravelInfobarDB
+
+Data.lua
+TravelInfobar.lua
